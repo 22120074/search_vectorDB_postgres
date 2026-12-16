@@ -1,0 +1,31 @@
+<!--
+================================================================================
+MỤC ĐÍCH CỦA FILE:
+- Giao diện Web tối giản (Vanilla HTML thuần, không dùng framework) dùng để kiểm
+  thử trực quan và so sánh chất lượng các chế độ tìm kiếm của Backend
+  (Keyword Search, Semantic Vector Search, và Hybrid Search RRF).
+
+NHIỆM VỤ TRONG TƯƠNG LAI:
+1. Khu vực thanh tìm kiếm & điều khiển chế độ:
+   - Ô nhập từ khóa tiếng Việt (có dấu, không dấu, viết tắt, mô tả ngữ nghĩa).
+   - Bộ chọn chế độ tìm kiếm: Hybrid (RRF) | Keyword (FTS + Trigram) | Semantic (Vector).
+   - Nút thực hiện tìm kiếm và nút xóa bộ lọc.
+2. Khu vực nút test nhanh (Quick Test Presets):
+   - Tập hợp các nút bấm sẵn với các ca kiểm thử điển hình (ví dụ: gõ không dấu,
+     gõ sai chính tả, từ viết tắt như "balo nu", "tui deo cheo", tìm theo ngữ nghĩa/nhu cầu).
+3. Khu vực bộ lọc (Filters):
+   - Dropdown chọn danh mục (category), thương hiệu (brand) và ô nhập khoảng giá (min/max)
+     được nạp động từ API GET /api/products/filters.
+4. Khu vực hiển thị thông số Debug (Debug Panel):
+   - Hiển thị truy vấn gốc vs truy vấn sau chuẩn hóa/mở rộng từ đồng nghĩa,
+     tổng thời gian xử lý, thời gian embedding, thời gian truy vấn DB.
+5. Bảng/Danh sách kết quả tìm kiếm:
+   - Hiển thị tên sản phẩm, danh mục, thương hiệu, giá, đánh giá cùng các cột điểm
+     xếp hạng chi tiết (rank, fts_score, trgm_score, vector_score, rrf_score) và phân trang.
+6. Liên kết tệp style.css và app.js.
+
+INPUT / OUTPUT DỰ KIẾN:
+- Input: Thao tác nhập từ khóa, chọn chế độ, chọn bộ lọc từ người kiểm thử.
+- Output: Cấu trúc DOM để app.js gắn sự kiện và đổ dữ liệu JSON trả về từ Backend.
+================================================================================
+-->

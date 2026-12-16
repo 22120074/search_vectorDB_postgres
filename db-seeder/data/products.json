@@ -1,0 +1,10 @@
+{
+  "_note": {
+    "muc_dich": "Lưu trữ tập dữ liệu sản phẩm E-commerce tiếng Việt mẫu (hoặc dữ liệu đã trích xuất/làm sạch từ bộ Vietnamese Tiki E-Commerce Dataset trong thư mục dataset/) để phục vụ quá trình nạp dữ liệu thử nghiệm vào PostgreSQL.",
+    "nhiem_vu_tuong_lai": [
+      "Chứa mảng JSON các đối tượng sản phẩm đã chuẩn hóa từ nguồn CSV/Tiki hoặc dữ liệu mẫu tự biên soạn.",
+      "Cấu trúc dự kiến cho mỗi phần tử (Input cho seed-data.js): id, name (tên sản phẩm tiếng Việt có dấu), description (mô tả chi tiết), category (danh mục), brand (thương hiệu), price (giá bán), original_price (giá gốc), rating_average (điểm đánh giá), review_count (số lượt đánh giá), quantity_sold (số lượng đã bán).",
+      "Output dự kiến: Được scripts/seed-data.js đọc vào, kết hợp sinh vector embedding từ các trường văn bản (name, description, category, brand) rồi ghi vào bảng products trong PostgreSQL."
+    ]
+  }
+}

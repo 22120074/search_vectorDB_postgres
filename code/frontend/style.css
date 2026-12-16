@@ -1,0 +1,20 @@
+/*
+ * ============================================================================
+ * MỤC ĐÍCH CỦA FILE:
+ * - Định dạng giao diện gọn nhẹ, rõ ràng (Vanilla CSS thuần) cho trang kiểm thử
+ *   Hybrid Search, ưu tiên khả năng đọc nhanh các chỉ số debug và điểm xếp hạng.
+ *
+ * NHIỆM VỤ TRONG TƯƠNG LAI:
+ * 1. Thiết lập biến CSS cơ bản (màu sắc, font chữ dễ đọc, font monospace cho điểm số
+ *    và thời gian thực thi, khoảng cách layout).
+ * 2. Bố cục tổng thể (container căn giữa, phân vùng rõ ràng: thanh tìm kiếm,
+ *    nhóm nút test nhanh, thanh bộ lọc, hộp thông tin debug và bảng kết quả).
+ * 3. Tạo kiểu cho các thẻ badge/pill hiển thị điểm số thành phần (FTS, Trigram,
+ *    Vector, RRF) với màu phân biệt trực quan để dễ so sánh giữa các chế độ tìm kiếm.
+ * 4. Tạo kiểu cho trạng thái loading, trạng thái rỗng (không có kết quả) và thông báo lỗi.
+ *
+ * INPUT / OUTPUT DỰ KIẾN:
+ * - Input: Các class/id DOM được định nghĩa trong index.html.
+ * - Output: Giao diện kiểm thử sạch sẽ, trực quan trên trình duyệt.
+ * ============================================================================
+ */
