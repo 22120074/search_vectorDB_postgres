@@ -26,3 +26,7 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+# Local AI agent instructions & prompt logs
+Agent.md
+prompt-history.log
